@@ -53,7 +53,8 @@ for name, (basis, sammlung) in SHOPS.items():
             continue
         for pid, p in treffer.items():
             if pid not in stand[name]:
-                melden(f"Neu bei {name}", p["title"], f"{basis}/products/{p['handle']}")
+                link = f"{basis}/products/{p['handle']}"
+                melden(f"Neu bei {name}", f"{p['title']}\n{link}", link)
                 stand[name].append(pid)
     except Exception as e:
         fehler.append(f"{name}: {e}")
