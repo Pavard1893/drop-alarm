@@ -12,6 +12,7 @@ SHOPS = {
     "CTRL Cards": ("https://ctrlcards.com/en-de", "breaks"),
     "TradingcardBrothers": ("https://tradingcardbrothers.de", "breaks"),
     "VTBreaks": ("https://vtbreaks.shop", "breaks"),
+    "Hall of Collect": ("https://hallofcollect.de", "breaks"),
 }
 STAND = Path("gesehen.json")
 TOPIC = os.environ["NTFY_TOPIC"]
